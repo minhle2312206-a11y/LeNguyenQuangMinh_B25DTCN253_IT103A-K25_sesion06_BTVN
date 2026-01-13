@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký lịch khám</title>
+    <link rel="stylesheet" href="/css.css">
+</head>
+
+<body>
+    <header>
+        <h1>Đăng ký lịch khám</h1>
+        <nav class="menu">
+            <a href="./Trangchu.html" style="text-decoration: none;">Trang chủ </a>
+            <a href="./Dichvu.html" style="text-decoration: none;">Dịch Vụ </a>
+            <a href="./Dangkylichkham.html" style="text-decoration: none;">Đăng ký lịch khám</a>
+        </nav>
+    </header>
+    <br>
+    <form action="">
+        <label for="username">Họ và tên</label>
+        <br>
+        <input type="text" placeholder="Nhập họ tên" name="username" id="username">
+        <br>
+        <br>
+        <label for="email">Email</label>
+        <br>
+        <input type="email" placeholder="example@gmail.com" name="email" id="email">
+        <br>
+        <br>
+        <label for="sdt">Số điện thoại</label>
+        <br>
+        <input type="tel" name="sdt" id="sdt">
+        <br><br>
+        <label for="service">Chọn dịch vụ</label>
+        <br>
+        <select name="service" id="service">
+            <option value="Khám răng tổng quát">Khám răng tổng quát</option>
+            <option value="Lấy cao răng">Lấy cao răng</option>
+            <option value="Tẩy trắng răng">Tẩy trắng răng</option>
+            <option value="Niềng răng">Niềng răng</option>
+        </select>
+        <br><br>
+        <label for="date">Ngày khám</label>
+        <br>
+        <input type="date" name="date" id="date">
+        <br><br>
+        <label for="note">Ghi chú thêm</label>
+        <br>
+        <textarea name="note" id="note" placeholder="Yêu cầu thêm..."></textarea>
+        <br><br>
+        <button type="submit">Gửi đăng ký</button>
+    </form>
+</body>
+<footer>
+    <p id="mot">&copy; 2026 Nha Khoa Chăm Sóc Nụ Cười Việt</p>
+    <p id="hai">Địa chỉ: 123 Đường Nụ Cười-Hotline: 0900 000 000</p>
+</footer>
+
+</html>

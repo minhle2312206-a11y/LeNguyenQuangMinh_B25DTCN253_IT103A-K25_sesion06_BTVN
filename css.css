@@ -1,0 +1,94 @@
+body {
+    background-color: aliceblue;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    background-color: rgb(148, 238, 208);
+    color: rgb(2, 87, 2);
+}
+
+.menu {
+    background-color: lightblue;
+    word-spacing: 2px;
+    font-size: larger;
+    font-weight: 700;
+}
+
+.menu a {
+    color: blue;
+}
+
+.menu a:hover {
+    background-color: rgb(60, 85, 194);
+    color: white;
+}
+
+section {
+    background-color: white;
+}
+
+div {
+    background-color: white;
+}
+
+h2 {
+    color: rgb(2, 87, 2)
+}
+
+li:hover {
+    background-color: aliceblue;
+    color: rgb(63, 151, 180);
+}
+
+footer {
+    text-align: center;
+    background-color: darkgreen;
+    color: white;
+}
+
+#mot {
+    margin-bottom: 0px;
+}
+
+#hai {
+    margin-top: 2px;
+}
+
+th {
+    background-color: lightskyblue;
+}
+
+form {
+    text-align: center;
+    font-size: larger;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    font-size: larger;
+}
+
+button:hover {
+    background-color: rgb(1, 53, 1);
+}
+
+input:focus {
+    background-color: rgb(116, 172, 190);
+}
+
+textarea:focus {
+    background-color: rgb(116, 172, 190)
+}
+
+select:hover {
+    background-color: rgb(116, 172, 190)
+}
+
+input {
+    font-size: 18px;
+}
